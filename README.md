@@ -60,9 +60,12 @@ Notepad++ is freely available but only in Windows PC. It is not modern but it is
 
 ## Step 2: Save "rundolines"
 
-Locate the "rundolines" folder under `Stata_notepad++_setup` folder. The "rundolines" folder contains rundolines programmes and the user-settings file, `rundolines.ini`. These were originally developed by Friedrich Huebler and I tweaked so that the focus is back to the editor.
+Locate the "rundolines" folder under `rundolines` folder. Unzip the folder. The "rundolines" folder contains rundolines autoit source programme script and the user-settings file, `rundolines.ini`. These were originally developed by Friedrich Huebler and I tweaked so that the focus is back to the editor.
 
-Two files will be placed under: `C:/yourfolder/Stata18/ado/personal/`
+Compile the autoit programme script and create your rundolines programme. See details here [Issues with the rundolines programme
+](#compiling)
+
+All files will be placed under: `C:/yourfolder/Stata18/ado/personal/`
 
 Please create **ado** and **personal** folders as necessary. ![](image/rundolines_new.png)
 
@@ -112,15 +115,15 @@ If you have done so already, skip this step. If you haven't, see Integration 1: 
 
 First of all, VSCode should recognise the Stata programming language and highlight the syntax with pre-defined colours. In VSCode, the user-contributed extension, *Stata Enhanced*, does this job.
 
-On the left-hand side of VSCode menu, you'll see an icon for Extensions. Search for *Stata Enhanced* and click `install`. Done.
+On the left-hand side of VSCode menu, you'll see an icon for Extensions. Search for *Stata Enhanced* by Kyle Barron and click `install`. 
 
-### B. To run the code, we need "Code Runner".
+### B. To run the code, install "vs-code-runner".
 
-*Stata Enhanced* highlights syntax, but running the code is a separate step. For this, we need to install the extension called *Code Runner*. Click on Extension icon and search for *Code Runner* and click `install`.
+*Stata Enhanced* highlights syntax, but running the code is a separate step. For this, we need to install the extension called *vs-code-runner*. Click on the Extension icon and search for *vs-code-runner* by HarryHopkinson and click `install`.
 
-### C. Change USER settings for "Code Runner".
+### C. Change USER settings for "vs-code-runner".
 
-As *Code Runner* can run many programming languages, we need to ensure Stata is included in the settings. To do so, we need to open VSCode settings json file. Press F1. This triggers an empty window. This is called Command Palette. The cursor is waiting for a command. Start typing "Open User Settings (JSON)", and press enter. In settings.json file, along with other VSCode settings, include code-runner configuration as below.
+As *vs-code-runner* can run multiple programming languages, we need to ensure Stata is included in the settings. To do so, we need to open VSCode settings json file. Press F1. This triggers an empty window. This is called Command Palette. The cursor is waiting for a command. Start typing "Open User Settings (JSON)", and press enter. In settings.json file, along with other VSCode settings, include the  configuration as below.
 
 ``` py
       {
@@ -149,6 +152,14 @@ In VSCode, press `F1 (or fn+F1 in laptops) > type Preferences: Open Keyboard Sho
 [
 
   // ========= STATA =======
+  // Customise the default ctrl+d first
+  {
+    "key": "ctrl+shift+f",
+    "command": "editor.action.addSelectionToNextFindMatch",
+    "when": "editorFocus"
+  },
+  
+  // use ctrl+d to run Stata code in VSCode
   {
     "key": "ctrl+d",
     "command": "code-runner.run",
@@ -169,6 +180,21 @@ Open any `do` file and type `display 2-3` three times in separate lines. Highlig
 Stata windows opens up fine, but in VSCode, another Output panel pops up. As we cannot disable this, the best way we can get around the problem is to place that Output panel to the bottom or right of VSCode.
 
 ![](image/Output_Panel_Bottom.png)
+## Issues with the rundolines programme <a href="compiling" id="compiling"/>
+
+Downloading and running a precompiled executable has become problematic following recent Windows updates. You can compile the supplied AutoIt source file yourself.
+
+1. Download and install AutoIt from https://www.autoitscript.com/site/autoit/downloads/
+and click Installer under **Autoit Full Installation**.
+2. To install, run the installer by accepting the default installation options.
+3. In Windows File Explorer, locate the downloaded `rundolines.au3` source file available in the "rundolines" folder.
+4. Right-click the `.au3` file and select **Open with → AutoIt v3 Script**.
+5. The script will open in a new AutoIt editor window. From the top menu, click **Tools → Compile**.
+6. Wait for compilation to finish.
+7. The resulting `.exe` file will be created alongside the source file (unless you specify another location).
+8. Place the resulting file in the appropriate folder. 
+
+**Note:** Windows security warnings may still appear, even when compiling the file yourself. 
 
 # Integration 3: Stata + Sublime Text 4
 
