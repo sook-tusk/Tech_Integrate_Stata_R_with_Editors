@@ -49,7 +49,7 @@ In the VS Code sidebar on the left, click the **Extensions** icon. Search for *S
 
 Download and unzip the StataBridge v0.1.2 folder. Place it in an appropriate folder. In VSCode extensions, click on ... and select "Install from VSIX...". Locate the Miscrosoft Visual Studio Extension file, '`StataBridge v0.1.2`.
 
-Now, open a do file and press *Ctrl+Enter* to run the code. You may change the keyboard shortcut as you wish. Press F1 \> Open Keyboard Shortcuts \> type Run code. Change the shortcut as desired.
+Now, open a do file and press *Ctrl+Enter* to run the code. You may change the keyboard shortcut as you wish. Press F1 \> Open Keyboard Shortcuts \> to do so. Change the shortcut as desired.
 
 ## Step 3: All done. Test it.
 
