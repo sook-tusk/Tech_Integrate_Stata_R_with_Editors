@@ -8,7 +8,7 @@ For Sublime-R integration, see a separate repository here (<https://github.com/s
 
 Download Sublime Text 4 (<https://www.sublimetext.com>), Notepad++(<https://notepad-plus-plus.org/downloads/>), and Visual Studio Code (<https://code.visualstudio.com/>). Both 32 bit and 64 bit version (in Windows PC) should work. Should you experience any compatibility issues while using earlier Stata versions (e.g., Stata 14), consider the *32 bit* version. For Notepad++ and Visual Studio Code, any latest version should be fine.
 
-Once installed, play with them by yourself. Simple googling with get you started with basic functionality (opening a folder tree in the editor, using command palette) fairly quickly. There are many excellent resources online. When you are familiar with basic functionality, go ahead and follow the instructions here that walk you through integrating these fabulous tools with Stata.
+Once installed, play with them by yourself. Simple googling with get you started with basic functionality (opening a folder tree in the editor, using command palette) fairly quickly. There is no shortage of excellent resources online. When you are familiar with basic functionality, go ahead and follow the instructions here that walk you through integrating these fabulous tools with Stata.
 
 ## Why bother?
 
@@ -34,7 +34,7 @@ General principles are similar across platforms. The procedures for Mac users ar
 
 ## Step 1: Install VSCode
 
-VSCode (Download here <https://code.visualstudio.com/>) is open source and freely available across platform (Windows, Mac and Linux). It is modern and boasts aesthetically-pleasing interface. VSCode is evolving very fast thanks to many contributors and in constant development. This means ongoing support is available from many fellow users and developers. You can open an entire project and open files side by side. Please note that VSCode could take up a significant amount of RAM space when a folder tree is complex and the number of file is large. You can learn to display images without leaving the editor. So, why not reap the benefit by running Stata code here?
+VSCode (Download here <https://code.visualstudio.com/>) is open source and freely available across platform (Windows, Mac and Linux). It is modern and boasts aesthetically-pleasing interface. VSCode is evolving very fast thanks to a growing community of contributors and is in constant development. This means ongoing support is available from fellow users and developers. You can open an entire project and open files side by side. Please note that VSCode could take up a significant amount of RAM space when a folder tree is complex and the number of file is large. You can learn to display images without leaving the editor. So, why not reap the benefit by running Stata code here?
 
 ## Step 2: Set VSCode to run Stata code
 
@@ -226,7 +226,7 @@ Restart VSCode. Then, open a do file to run. Highlight a line of code. To run th
 
 ## Using multiple versions of Stata
 
-You can do so! As I have two versions of Stata, I set Sublime Text 4 to run Stata 14, while Visual Studio Code interacting with Stata 18 (by editing ini file accordingly). The benefit is huge as Stata 14 lacks many options (e.g., current line highlighting, gutter-colour options, etc). Sublime Text will take care of all these.
+You can do so! As I have two versions of Stata, I set Sublime Text 4 to run Stata 14, while Visual Studio Code interacting with Stata 18 (by editing ini file accordingly). The benefits are substantial, as Stata 14 lacks several key features (e.g., current line highlighting, gutter-colour options, etc). Sublime Text will take care of all these.
 
 ## System directory
 
