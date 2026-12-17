@@ -1,6 +1,6 @@
 ## Integrate Stata and R with Modern External Editors
 
-Stata integration resources are often out of date and scattered. Here, I bring three `modern(ish)` editors for coding. This will help you run Stata code from `modern(ish)` external editors, such as Sublime Text 4, Notepad++, and Visual Studio Code.
+Stata integration resources are often out of date and scattered. Here, I bring  `modern(ish)` editors for coding. This will help you run Stata code from `modern(ish)` external editors, such as Sublime Text 4 and Visual Studio Code.
 
 \*Updates in Nov 2023: You may use earlier versions of Sublime Text to run Stata code (tested in Windows PC). See the keymap, [SublimeText-KeyBindings](SublimeText-KeyBindings/Stata-ST3.sublime-keymap) for ST3 and ST4 under `SublimeText-KeyBindings` folder in the repository.
 
@@ -20,28 +20,6 @@ Finally, one needs changes from the *default* editor! The freedom to choose an e
 
 Migrating to a new PC? All information you need is here.
 
-## What do I offer?
-
-## Stata
-
-### Stata + Notepad++
-
-There is a great guide linking Stata to Notepad++ by <https://huebler.blogspot.com/2008/04/stata.html>. It is great. The only thing that bothered me was the focus being left in Stata (cursor is on Stata window). As such, I tweaked his code to bring the focus back to the editor where code was sent from.
-
-### Stata + Visual Studio Code
-
-I essentially recycled the notepad++ integration procedure by configuring my tweaked rundolines programmes in the VSCode to run Stata code.
-
-### Stata + Sublime Text 4
-
-Sublime Text (<https://www.sublimetext.com>) is stunning and incredibly fast. You'll see Sublime Text just launches in a second. It's beautiful. It's a pure joy!
-
-I have to admit that Sublime Text has *some* learning curve. First-time users may find Sublime Text overwhelming due to its technical aspects to learn. I think this is totally worth it. Allow yourself to learn at your own pace and learn a keyboard shortcut one at a time. Once you get the hang of using menu options and their corresponding shortcuts, code-writing becomes very fast. Sublime Text has become an indispensable tool for me over years and I highly recommend using it.
-
-For integration, there is an excellent resource: <https://packagecontrol.io/packages/StataEditor>.
-
-I have a light theme dedicated to run Stata code for Sublime Text 3. My customised light-theme is available in the repository.
-
 # INSTRUCTIONS 
 
 Click on the green button, Code, and select Download ZIP. Unzip it and follow the instructions below.
@@ -52,156 +30,66 @@ General principles are similar across platforms. The procedures for Mac users ar
 
 # In Windows :
 
-# Integration 1: Stata 18 + Notepad++
-
-## Step 1: Install Notepad++
-
-Notepad++ is freely available but only in Windows PC. It is not modern but it is robust. Sometimes, I just quickly edit files here, rather than running the code.
-
-## Step 2: Save "rundolines"
-
-Locate the "rundolines" folder under `rundolines` folder. Unzip the folder. The "rundolines" folder contains rundolines autoit source programme script and the user-settings file, `rundolines.ini`. These were originally developed by Friedrich Huebler and I tweaked so that the focus is back to the editor.
-
-Compile the autoit programme script and create your rundolines programme. See details here [Issues with the rundolines programme
-](#compiling)
-
-All files will be placed under: `C:/yourfolder/Stata18/ado/personal/`
-
-Please create **ado** and **personal** folders as necessary. ![](image/rundolines_new.png)
-
-Open the *ini* file and customise the Stata version and path (the image above shows the settings for Stata 16).
-
-I usually create a backup .ini file by renaming it as `rundolines_raw.ini` for future reference, while keeping the current customised version of .ini file.
-
-## Step 3: Set Notepad++ to run Stata code
-
-The next step is set Notepad++ to add Stata in the programming language list and set a shortcut to run the Stata code. Under the `Stata_notepad++_setup` folder, you'll see the folder, `userDefineLangs`, and other xml files including shortcuts. Select all of these and place them here:
-
-> C:\\Users\\username\\AppData\\Roaming\\Notepad++\\
-
-To get the shortcut to work correctly, you also need to ensure the `rundolines.exe` path. Open `shortcuts.xml` and customise the rundolines.exe path as needed. ![](image/Notepad++_rundolines_path.png)
-
-Apart from setting the rundolines.exe path, there is *no need to customise shortcuts*. You'll see I've set Ctrl+D to run Stta code and Ctrl + L to select the current line shortcut in Notepad++. Other shortcuts were also modified to match with Sublime Text's shortcuts. Here's the summary:
-
-> *Ctrl + D* : Run Stata code
-
-> *Ctrl + L* : Select current line
-
-> *Alt + D* : Duplicate line
-
-> *Ctrl + Shift + K* : Delete current line
-
-> *Ctrl + Alt + Up/Down* : Multiple cursors
-
-You can change the shortcuts in Notepad++'s **Run** menu. This should help with your workflow, but if you need additional help, visit Friedrich Huebler's blog: <https://huebler.blogspot.com/2008/04/stata.html>.
-
-## Step 4: All done. Test it.
-
-Open any `do` file and test running some Stata code by pressing Ctrl+D.
-
-# Integration 2: Stata 18 + Visual Studio Code
+# Integration 1: Stata 18 + Visual Studio Code
 
 ## Step 1: Install VSCode
 
-VSCode (Download here <https://code.visualstudio.com/>) is open source and freely available across platform (Windows, Mac and Linux). It is modern, compared to notepad++, and boasts aesthetically-pleasing interface. VSCode is evolving very fast thanks to many contributors and in constant development. This means ongoing support is available from many fellow users and developers. You can open an entire project and open files side by side. Please note that VSCode could take up a significant amount of RAM space when a folder tree is complex and the number of file is large. You can learn to display images without leaving the editor. So, why not reap the benefit by running Stata code here?
+VSCode (Download here <https://code.visualstudio.com/>) is open source and freely available across platform (Windows, Mac and Linux). It is modern and boasts aesthetically-pleasing interface. VSCode is evolving very fast thanks to many contributors and in constant development. This means ongoing support is available from many fellow users and developers. You can open an entire project and open files side by side. Please note that VSCode could take up a significant amount of RAM space when a folder tree is complex and the number of file is large. You can learn to display images without leaving the editor. So, why not reap the benefit by running Stata code here?
 
-## Step 2: Save "rundolines"
-
-If you have done so already, skip this step. If you haven't, see Integration 1: Stata 18 + Notepad++ above.
-
-## Step 3: Set VSCode to run Stata code
+## Step 2: Set VSCode to run Stata code
 
 ### A. Install "Stata Enhanced" to highlight Stata syntax.
 First, VS Code needs to recognise Stata as a programming language and apply syntax highlighting using predefined colours. To enable this, install the user-contributed extension *Stata Enhanced*.
 
 In the VS Code sidebar on the left, click the **Extensions** icon. Search for *Stata Enhanced* by Kyle Barron, then click **Install**.
 
-**Dec 2026: The VSCode-Stata integration requires updates. Please do not proceed**
+### B. To run the code, install unofficial "StataBridge v0.1.2".
 
-### B. To run the code, install "vs-code-runner".
+*Stata Enhanced* highlights syntax, but running the code is a separate step. Previously, I used extensions *code runner* and *vs-code-runner* in conjunction with the rundoline programme. For various reasons, I decided to try the AI-generated **StataBridge v0.1.2**. It works well, apart from a few known issues.
 
-*Stata Enhanced* highlights syntax, but running the code is a separate step. For this, we need to install the extension called *vs-code-runner*. Click on the Extension icon and search for *vs-code-runner* by HarryHopkinson and click `install`.
+Download and unzip the StataBridge v0.1.2 folder. Place it in an appropriate folder. In VSCode extensions, click on ... and select "Install from VSIX...". Locate the Miscrosoft Visual Studio Extension file, '`StataBridge v0.1.2`.
 
-### C. Change USER settings for "vs-code-runner".
+Now, open a do file and press *Ctrl+Enter* to run the code. You may change the keyboard shortcut as you wish. Press F1 \> Open Keyboard Shortcuts \> type Run code. Change the shortcut as desired.
 
-As *vs-code-runner* can run multiple programming languages, we need to ensure Stata is included in the settings. To do so, we need to open VSCode settings json file. Press F1. This triggers an empty window. This is called Command Palette. The cursor is waiting for a command. Start typing "Open User Settings (JSON)", and press enter. In settings.json file, along with other VSCode settings, include the  configuration as below.
+## Step 3: All done. Test it.
 
-``` py
-      {
-        "workbench.colorTheme": "One Dark Pro",
-        "code-runner.executorMap": {
-            "stata": "C:\\Installed_PG\\Stata18\\ado\\personal\\rundolines.exe",
+Open any `do` file and type `display 2-3` three times in separate lines. Highlight the line of code and press `Ctrl+Enter` (No need to highlight if you run a single line of code).
 
-        },
-        "code-runner.executorMapByFileExtension": {
-            ".do": "stata",
-        },
-        "code-runner.saveFileBeforeRun": true,
-        "code-runner.showExecutionMessage": false,
-      }
-```
+## Known issues and next Steps:
 
-As I am not planning on using other programming languages, I simplified the configuration as above.
+- This extension requires Python and pywin32. If you have Sublime Text installed, you may have already installed Python and pywin32. If not, please install Python and pywin32 first.
 
-### D. Set a shortcut key, ctrl+d.
+- Stata taking longer than expected to launch.
+*Error: Stata COM/RPC connection failed. The session may have closed or become inaccessible. (-2147023174, 'The RPC server is unavailable.', None, None)*
 
-Set as `ctrl+d` to run Stata code (consistent with Sublime).
+_Temporary solution: Close the error message and send the code again. You need to do this three times. The second attempt will usually trigger the Stata window to open, and the third attempt will usually execute the code._
 
-In VSCode, press `F1 (or fn+F1 in laptops) > type Preferences: Open Keyboard Shortcuts (JSON)` to open the shortcut keys json file. Copy and paste the following at the end of the json file inside the square brackets, `[]`.
+- Fix the blinking cursor issue in Stata command window 
 
-``` py
-[
+_Temporary solution: click on the Stata command window then click anywhere on the do file in VSCode. This will remove the blinking cursor in Stata command window._
 
-  // ========= STATA =======
-  // Customise the default ctrl+d first
-  {
-    "key": "ctrl+shift+f",
-    "command": "editor.action.addSelectionToNextFindMatch",
-    "when": "editorFocus"
-  },
-  
-  // use ctrl+d to run Stata code in VSCode
-  {
-    "key": "ctrl+d",
-    "command": "code-runner.run",
-    "when": "editorTextFocus && !editorReadonly && editorLangId == 'stata'"
-  },
+- Move the cursor to the next line after executing a command in VSCode
 
-]  
-```
+- Repetitive printing of project path of the do file in the Stata results window.
 
-You may change the keyboard shortcut as you wish. Press F1 \> Open Keyboard Shortcuts \> type Run code. Change the shortcut as desired.
-
-## Step 4: All done. Test it.
-
-Open any `do` file and type `display 2-3` three times in separate lines. Highlight the line of code and press `Ctrl+d` (No need to highlight if you run a single line of code).
-
-## Known issues
-
-Stata windows opens up fine, but in VSCode, another Output panel pops up. As we cannot disable this, the best way we can get around the problem is to place that Output panel to the bottom or right of VSCode.
+- Unnecessary output panel in VSCode can be simply closed manually. 
 
 ![](image/Output_Panel_Bottom.png)
-## Issues with the rundolines programme <a href="compiling" id="compiling"/>
 
-Downloading and running a precompiled executable has become problematic following recent Windows updates. You can compile the supplied AutoIt source file yourself.
 
-1. Download and install AutoIt from https://www.autoitscript.com/site/autoit/downloads/
-and click Installer under **Autoit Full Installation**.
-2. To install, run the installer by accepting the default installation options.
-3. In Windows File Explorer, locate the downloaded `rundolines.au3` source file available in the "rundolines" folder.
-4. Right-click the `.au3` file and select **Open with → AutoIt v3 Script**.
-5. The script will open in a new AutoIt editor window. From the top menu, click **Tools → Compile**.
-6. Wait for compilation to finish.
-7. The resulting `.exe` file will be created alongside the source file (unless you specify another location).
-8. Place the resulting file in the appropriate folder. 
-
-**Note:** Windows security warnings may still appear, even when compiling the file yourself. 
-
-# Integration 3: Stata + Sublime Text 4
+# Integration 2: Stata + Sublime Text 4
 
 ## Step 1: Install Sublime Text 4
 
 Download Sublime Text 4 (<https://www.sublimetext.com>). It is not completely free but there are ways to get around. There is no fixed time period until purchase. Supporting the developers is a great idea, too.
+
+### About Sublime Text 4
+
+Sublime Text (<https://www.sublimetext.com>) is stunning and incredibly fast. You'll see Sublime Text just launches in a second. It's beautiful. It's a pure joy!
+
+I have to admit that Sublime Text has *some* learning curve. First-time users may find Sublime Text overwhelming due to its technical aspects to learn. I think this is totally worth it. Allow yourself to learn at your own pace and learn a keyboard shortcut one at a time. Once you get the hang of using menu options and their corresponding shortcuts, code-writing becomes very fast. Sublime Text has become an indispensable tool for me over years and I highly recommend using it.
+
+I have a light theme dedicated to run Stata code for Sublime Text 3. My customised light-theme is available in the repository.
 
 ## Step 2: Install "Stata Editor" package in Sublime Text 4
 
