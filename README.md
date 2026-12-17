@@ -112,10 +112,11 @@ If you have done so already, skip this step. If you haven't, see Integration 1: 
 ## Step 3: Set VSCode to run Stata code
 
 ### A. Install "Stata Enhanced" to highlight Stata syntax.
+First, VS Code needs to recognise Stata as a programming language and apply syntax highlighting using predefined colours. To enable this, install the user-contributed extension *Stata Enhanced*.
 
-First of all, VSCode should recognise the Stata programming language and highlight the syntax with pre-defined colours. In VSCode, the user-contributed extension, *Stata Enhanced*, does this job.
+In the VS Code sidebar on the left, click the **Extensions** icon. Search for *Stata Enhanced* by Kyle Barron, then click **Install**.
 
-On the left-hand side of VSCode menu, you'll see an icon for Extensions. Search for *Stata Enhanced* by Kyle Barron and click `install`. 
+**Dec 2026: The VSCode-Stata integration requires updates. Please do not proceed**
 
 ### B. To run the code, install "vs-code-runner".
 
