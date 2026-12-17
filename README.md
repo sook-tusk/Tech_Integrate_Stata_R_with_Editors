@@ -24,8 +24,6 @@ Migrating to a new PC? All information you need is here.
 
 Click on the green button, Code, and select Download ZIP. Unzip it and follow the instructions below.
 
-In terms of complexity and effort for integration, Visual Studio Code may be the easiest. I assume Stata is already installed in your PC.
-
 General principles are similar across platforms. The procedures for Mac users are also shown. See [for Mac users](#macusers)
 
 # In Windows :
