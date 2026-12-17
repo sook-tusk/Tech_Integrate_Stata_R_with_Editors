@@ -95,7 +95,7 @@ I have a light theme dedicated to run Stata code for Sublime Text 3. My customis
 
 Check the excellent resource: <https://packagecontrol.io/packages/StataEditor> to install "Stata Editor" package in Sublime Text 4.
 
-As we did earlier with rundolines.ini file, we ensure Sublime Text recognises your Stata version and path. In Sublime Text menu, go to `Preferences > Package Settings > Stata Editor > Settings - User` to open the user customisation file. Copy below or edit as necessary.
+In Sublime Text menu, go to `Preferences > Package Settings > Stata Editor > Settings - User` to open the user customisation file. Copy below or edit as necessary.
 
 ``` py
 {
@@ -227,8 +227,6 @@ Restart VSCode. Then, open a do file to run. Highlight a line of code. To run th
 ## Using multiple versions of Stata
 
 You can do so! As I have two versions of Stata, I set Sublime Text 4 to run Stata 14, while Visual Studio Code interacting with Stata 18 (by editing ini file accordingly). The benefit is huge as Stata 14 lacks many options (e.g., current line highlighting, gutter-colour options, etc). Sublime Text will take care of all these.
-
-If you are using multiple versions, it's best to place `rundolines.exe` along with Stata exe file as `C:yourpath\Stata18\rundolines.exe`. After recent Windows Updates, I needed to change as above to get VSCode to run Stata code accordingly.
 
 ## System directory
 
