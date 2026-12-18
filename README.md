@@ -71,6 +71,7 @@ Click Download Windows installer (64-bit).
 
 4. Verify the installation:
 `python -c "import win32com.client; print('OK')"`
+
 If OK appears, Python and pywin32 are ready.
 
 _No npm or JavaScript development environment is required._
