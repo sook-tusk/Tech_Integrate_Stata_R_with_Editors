@@ -45,7 +45,38 @@ In the VS Code sidebar on the left, click the **Extensions** icon. Search for *S
 
 *Stata Enhanced* highlights syntax, but running the code is a separate step. Previously, I used extensions *code runner* and *vs-code-runner* in conjunction with the rundoline programme. For various reasons, I decided to try the AI-generated **StataBridge v0.1.2**. It works well, apart from a few known issues.
 
-Download and unzip the StataBridge v0.1.2 folder. Place it in an appropriate folder. In VSCode extensions, click on ... and select "Install from VSIX...". Locate the Miscrosoft Visual Studio Extension file, '`StataBridge v0.1.2`.
+#### Pre-requisites
+Before installing StataBridge, make sure Python 3 and pywin32 are installed on your Windows computer.
+
+This extension requires Python and pywin32. 
+
+StataBridge requires:
+
+- Windows
+- Visual Studio Code
+- Stata
+- Python 3
+- pywin32
+
+Installing Python and pywin32
+
+1. Download and install Python from https://www.python.org/downloads/windows/.
+Scroll down to Python 3.13.17.
+Click Download Windows installer (64-bit).
+
+2. Open Windows PowerShell.
+
+3. Run:
+`python -m pip install pywin32`
+
+4. Verify the installation:
+`python -c "import win32com.client; print('OK')"`
+If OK appears, Python and pywin32 are ready.
+
+_No npm or JavaScript development environment is required._
+
+#### Install the StataBridge in VS Code
+Download and unzip the StataBridge v0.1.2 folder in the current repository. Place it in an appropriate folder. In VSCode extensions, click on ... and select "Install from VSIX...". Locate the Miscrosoft Visual Studio Extension file, '`StataBridge v0.1.2`.
 
 Now, open a do file and press *Ctrl+Enter* to run the code. You may change the keyboard shortcut as you wish. Press F1 \> Open Keyboard Shortcuts \> to do so. Change the shortcut as desired.
 
@@ -54,8 +85,6 @@ Now, open a do file and press *Ctrl+Enter* to run the code. You may change the k
 Open any `do` file and type `display 2-3` three times in separate lines. Highlight the line of code and press `Ctrl+Enter` (No need to highlight if you run a single line of code).
 
 ## Known issues and next Steps:
-
-- This extension requires Python and pywin32. If you have Sublime Text installed, you may have already installed Python and pywin32. If not, please install Python and pywin32 first.
 
 - Stata taking longer than expected to launch.
 *Error: Stata COM/RPC connection failed. The session may have closed or become inaccessible. (-2147023174, 'The RPC server is unavailable.', None, None)*
