@@ -60,7 +60,7 @@ Open any `do` file and type `display 2-3` three times in separate lines. Highlig
 - Stata taking longer than expected to launch.
 *Error: Stata COM/RPC connection failed. The session may have closed or become inaccessible. (-2147023174, 'The RPC server is unavailable.', None, None)*
 
-_Temporary solution: Close the error message and send the code again. You will end up running the first line of code three times. The second attempt will usually trigger the Stata window to open, and the third attempt will usually execute the code._
+_Temporary solution: Close the error message and send the code again. You might need to run the first line of code two (or even three times) when initiating the session. The second attempt will usually cause the Stata window to open, and the third attempt (if needed) will usually execute the code._
 
 - Fix the blinking cursor issue in Stata command window 
 
